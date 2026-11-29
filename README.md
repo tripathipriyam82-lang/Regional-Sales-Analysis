@@ -1,4 +1,7 @@
+<img width="1553" height="875" alt="Dashboard1 png" src="https://github.com/user-attachments/assets/b8e1226a-abc6-45b2-bf0c-948149aaaf53" />
+
 # Regional Sales Performance Analysis & Visualization
+
 
 ## Project Overview
 
